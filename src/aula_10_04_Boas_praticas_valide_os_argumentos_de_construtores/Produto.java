@@ -9,9 +9,8 @@ public class Produto {
     int quantidadeEstoque;
 
     Produto() {
-        Objects.requireNonNull(nome, "nome é obrigatório");
-       this.quantidadeEstoque = 1250;
-       this.nome = "filé";
+        this.quantidadeEstoque = 1250;
+        this.nome = "filé";
     }
 
     Produto(String nome) {
@@ -22,7 +21,7 @@ public class Produto {
 
     Produto(String nome, int estoqueInicial) {
         Objects.requireNonNull(nome, "nome é obrigatório");
-        if(estoqueInicial < 0){
+        if (estoqueInicial < 0) {
             throw new IllegalArgumentException("Estoque inicial não pode ser negativo!!!!");
         }
         this.nome = nome;
