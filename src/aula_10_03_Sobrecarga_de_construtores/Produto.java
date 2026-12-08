@@ -7,8 +7,8 @@ public class Produto {
     int quantidadeEstoque;
 
     Produto() {
-        // this.quantidadeEstoque = 1250;
-        // this.nome = "filé";
+       this.quantidadeEstoque = 1250;
+       this.nome = "filé";
     }
 
     Produto(String nome) {
